@@ -49,7 +49,7 @@
 #include "ReadInit.h"
 
 
-extern char *CarInfoFile;
+extern const char *CarInfoFile;
 //
 // Static variable declarations
 //

@@ -108,8 +108,6 @@ extern HBITMAP TitleHbm;
 extern void (*Event)(void);
 extern GAME_SETTINGS 	GameSettings;
 extern RENDER_SETTINGS	RenderSettings;
-extern int __argc;
-extern char **__argv;
 
 #if SHOW_PHYSICS_INFO
 #include "draw.h"

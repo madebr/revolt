@@ -135,5 +135,6 @@ add_executable(revolt WIN32
     Revolt.rc
 )
 target_include_directories(revolt PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/source/inc")
-target_link_libraries(revolt PRIVATE ddraw d3drm dxguid winmm dinput8 dsound wsock32)
+target_link_libraries(revolt PRIVATE ddraw dxguid winmm dinput8 dsound wsock32)
 target_link_libraries(revolt PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}/source/lib/MSS32.LIB")
+target_compile_definitions(revolt PRIVATE DIRECTINPUT_VERSION=0x0800)
